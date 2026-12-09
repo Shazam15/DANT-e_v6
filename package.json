@@ -3,8 +3,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "bun --watch server.ts",
-    "start": "NODE_ENV=production bun server.ts",
+    "build": "NODE_ENV=production bun scripts/build/site.ts",
+    "dev": "bun scripts/build/site.ts && bun --watch server.ts",
+    "start": "bun run build && NODE_ENV=production bun server.ts",
     "test": "bun test",
     "shots": "node scripts/shots.mjs",
     "check": "node scripts/check.mjs",

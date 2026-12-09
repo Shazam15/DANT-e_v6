@@ -5,7 +5,8 @@ import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import { estimate } from "../js/pricing.js";
 
-const directory = process.env.DANTE_DATA_DIR || join(import.meta.dir, "../../data");
+// En Vercel el disco es de solo lectura salvo /tmp, que se borra cuando la función se recicla: ahí las cotizaciones no persisten.
+const directory = process.env.DANTE_DATA_DIR || (process.env.VERCEL ? "/tmp/dante-data" : join(import.meta.dir, "../../data"));
 const DB = join(directory, "cotizaciones.json");
 await mkdir(directory, { recursive: true });
 

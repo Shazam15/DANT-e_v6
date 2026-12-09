@@ -2,3 +2,7 @@ node_modules
 data
 shots
 video
+# generados por bun run build
+public/static
+src/server/site.gen.ts
+.vercel

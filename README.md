@@ -18,11 +18,16 @@ Sitio de la empresa ficticia DANT-e Engineering (cableado estructurado y fibra).
 
 ```sh
 bun install
-bun run start     # http://localhost:3000 (PORT para cambiarlo)
-bun run dev       # reconstruye al editar
+bun run start     # compila y sirve en http://localhost:3000 (PORT para cambiarlo)
+bun run dev       # compila y reinicia el servidor al editar server.ts o la API
+bun run build     # solo compila: public/static/ y src/server/site.gen.ts
 bun test
 node scripts/check.mjs   # axe WCAG AA en 5 rutas, ES/EN, escritorio y móvil
 ```
+
+## Vercel
+
+`vercel.json` activa el runtime de Bun y ejecuta `bun run build`. Vercel usa `server.ts` (preset Elysia), que exporta la app sin llamar a `listen()`; `public/` (incluido `public/static/`) lo sirve la CDN. Las cotizaciones se guardan en `/tmp`, que Vercel borra al reciclar la función: no persisten.
 
 ## Assets generados
 
