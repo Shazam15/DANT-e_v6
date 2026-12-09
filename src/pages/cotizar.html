@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cotizar · DANT-e Engineering</title>
+  <meta name="description" content="Estime el costo de su proyecto de cableado estructurado Cat 6A en balboas y solicite una cotización formal.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DANT-e Engineering">
+  <meta property="og:title" content="Cotizar · DANT-e Engineering">
+  <meta property="og:description" content="Estime el costo de su proyecto de cableado estructurado Cat 6A en balboas y solicite una cotización formal.">
+  <meta property="og:image" content="/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#080b0f">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <script>try{var l=localStorage.getItem("lang")}catch(e){}document.documentElement.dataset.lang=l||(navigator.language.slice(0,2)==="en"?"en":"es");document.documentElement.lang=document.documentElement.dataset.lang;document.documentElement.classList.add("js")</script>
+    <link rel="stylesheet" href="../styles/cotizar.css">
+  <script type="module" src="../js/main.js"></script>
+  <script type="module" src="../js/cotizar.js"></script>
+</head>
+<body>
+<dt-header></dt-header>
+<main id="main">
+  <header class="quote-opening"><div class="wrapper quote-intro"><div><p class="imprint"><span lang="es">Cotización</span><span lang="en">Project inquiry</span></p><h1><span lang="es">Su próximo<br>proyecto.</span><span lang="en">Your next<br>project.</span></h1></div><p class="lead"><span lang="es">Cuéntenos qué necesita conectar. Si conoce las cantidades, puede calcular el presupuesto en balboas mientras completa la solicitud.</span><span lang="en">Tell us what you need to connect. If you know the counts, you can estimate the budget in balboas as you fill out your request.</span></p></div></header>
+
+  <div class="wrapper quote">
+    <form id="qf" class="qf" novalidate>
+      <fieldset class="step">
+        <legend><span lang="es">Tipo de edificio</span><span lang="en">Building type</span></legend>
+        <div class="seg" id="tipos"></div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><span lang="es">Alcance inicial</span><span lang="en">Initial scope</span></legend>
+        <p class="muted" lang="es">Indique lo que conoce. Si aún no tiene cantidades, puede enviar una descripción del proyecto.</p>
+        <p class="muted" lang="en">Enter what you know. If you do not have counts yet, you can send a project description.</p>
+        <button class="text-action preset" type="button" id="versalles-example"><span lang="es">Cargar ejemplo de Versalles</span><span lang="en">Load Versalles example</span></button>
+        <div class="dials">
+          <div class="dial" data-k="niveles">
+            <span class="field-l"><span lang="es">Niveles</span><span lang="en">Levels</span><small lang="es">un IDF por nivel</small><small lang="en">one IDF per level</small></span>
+            <div class="stepper"><button type="button" class="key" data-d="-1" aria-label="Menos">−</button><input class="input" name="niveles" type="number" inputmode="numeric" min="1" max="60" value="1"><button type="button" class="key" data-d="1" aria-label="Más">+</button></div>
+          </div>
+          <div class="dial" data-k="datos">
+            <span class="field-l"><span lang="es">Puntos de datos</span><span lang="en">Data drops</span><small>Cat 6A</small></span>
+            <div class="stepper"><button type="button" class="key" data-d="-12" aria-label="Menos">−</button><input class="input" name="datos" type="number" inputmode="numeric" min="0" max="5000" value="0"><button type="button" class="key" data-d="12" aria-label="Más">+</button></div>
+            <input type="range" min="0" max="2000" step="4" data-for="datos" aria-label="Puntos de datos">
+          </div>
+        </div>
+        <details class="technical-disclosure quote-extra">
+          <summary><span lang="es">Agregar voz, cámaras, Wi-Fi o equipos</span><span lang="en">Add voice, cameras, Wi-Fi or equipment</span></summary>
+          <div class="dials">
+          <div class="dial" data-k="voz">
+            <span class="field-l"><span lang="es">Puntos de voz</span><span lang="en">Voice drops</span><small lang="es">mismo cable</small><small lang="en">same cable</small></span>
+            <div class="stepper"><button type="button" class="key" data-d="-4" aria-label="Menos">−</button><input class="input" name="voz" type="number" inputmode="numeric" min="0" max="2000" value="0"><button type="button" class="key" data-d="4" aria-label="Más">+</button></div>
+            <input type="range" min="0" max="600" step="2" data-for="voz" aria-label="Puntos de voz">
+          </div>
+          <div class="dial" data-k="cctv">
+            <span class="field-l"><span lang="es">Cámaras IP</span><span lang="en">IP cameras</span><small>PoE+</small></span>
+            <div class="stepper"><button type="button" class="key" data-d="-2" aria-label="Menos">−</button><input class="input" name="cctv" type="number" inputmode="numeric" min="0" max="1000" value="0"><button type="button" class="key" data-d="2" aria-label="Más">+</button></div>
+            <input type="range" min="0" max="200" step="1" data-for="cctv" aria-label="Cámaras IP">
+          </div>
+          <div class="dial" data-k="ap">
+            <span class="field-l"><span lang="es">Puntos de acceso Wi-Fi</span><span lang="en">Wi-Fi access points</span><small lang="es">opcional</small><small lang="en">optional</small></span>
+            <div class="stepper"><button type="button" class="key" data-d="-1" aria-label="Menos">−</button><input class="input" name="ap" type="number" inputmode="numeric" min="0" max="500" value="0"><button type="button" class="key" data-d="1" aria-label="Más">+</button></div>
+            <input type="range" min="0" max="100" step="1" data-for="ap" aria-label="Puntos de acceso">
+          </div>
+          </div>
+          <label class="toggle">
+          <input type="checkbox" name="activos" role="switch">
+          <span class="toggle-ui" aria-hidden="true"><i></i></span>
+          <span><b lang="es">Incluir equipos activos</b><b lang="en">Include active equipment</b><br><span class="muted" lang="es">Switches de acceso PoE+, switch core capa 3 y firewall. Sin esto, entregamos el cableado certificado y listo para conectar.</span><span class="muted" lang="en">PoE+ access switches, layer 3 core switch and firewall. Without it, we hand over certified cabling ready to plug in.</span></span>
+        </label>
+        </details>
+        <a class="compact-estimate" href="#ticket" hidden><span lang="es">Ver estimado</span><span lang="en">View estimate</span> <strong></strong> ↓</a>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><span lang="es">Contacto</span><span lang="en">Contact</span></legend>
+        <div class="contact">
+          <label class="field"><span><span lang="es">Nombre</span><span lang="en">Name</span> *</span><input class="input" name="nombre" required minlength="2" maxlength="80" autocomplete="name"></label>
+          <label class="field"><span><span lang="es">Correo</span><span lang="en">Email</span> *</span><input class="input" name="email" type="email" required maxlength="254" autocomplete="email"></label>
+          <label class="field"><span><span lang="es">Empresa</span><span lang="en">Company</span></span><input class="input" name="empresa" maxlength="120" autocomplete="organization"></label>
+          <label class="field"><span><span lang="es">Teléfono</span><span lang="en">Phone</span></span><input class="input" name="telefono" type="tel" maxlength="30" autocomplete="tel" placeholder="+507"></label>
+          <label class="field wide"><span><span lang="es">Detalles del proyecto</span><span lang="en">Project details</span></span><textarea class="input" name="mensaje" maxlength="2000" data-es-placeholder="Ubicación, fecha de inicio, si hay planos…" data-en-placeholder="Location, start date, whether drawings exist…"></textarea></label>
+          <label class="hp" aria-hidden="true">Web <input name="web" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <p class="form-msg" role="alert" hidden></p>
+        <button class="key key--signal send" type="submit"><span lang="es">Enviar solicitud</span><span lang="en">Send request</span> <span class="arrow" aria-hidden="true">→</span></button>
+      </fieldset>
+    </form>
+
+    <aside class="ticket-wrap">
+      <div class="ticket" id="ticket">
+        <div class="tk-head">
+          <img class="estimate-brand" src="../assets/dante-a1.webp" width="1086" height="320" alt="DANT-e Engineering">
+          <span class="label tk-folio"><span lang="es">Estimado preliminar</span><span lang="en">Preliminary estimate</span></span>
+        </div>
+        <div class="tk-meta label"><span id="tk-date"></span><span id="tk-type"></span></div>
+        <div class="tk-total"><span class="label"><span lang="es">Total con ITBMS</span><span lang="en">Total including tax</span></span><span class="num" id="tk-total"></span></div>
+        <p class="tk-empty" id="tk-empty"><span lang="es">Agregue un punto de red para ver un estimado.</span><span lang="en">Add a network drop to see an estimate.</span></p>
+        <details class="tk-details" id="tk-details">
+          <summary><span lang="es">Ver desglose de costos</span><span lang="en">View cost breakdown</span></summary>
+          <table class="tk-lines" id="tk-lines"></table>
+        <dl class="tk-sum">
+          <dt><span lang="es">Gestión y documentación 8 %</span><span lang="en">Management and documentation 8 %</span></dt><dd id="tk-ges"></dd>
+          <dt>Subtotal</dt><dd id="tk-sub"></dd>
+          <dt>ITBMS 7 %</dt><dd id="tk-itb"></dd>
+        </dl>
+        <div class="tk-foot">
+          <div><span class="label"><span lang="es">Rango</span><span lang="en">Range</span> ±12 %</span><span class="num" id="tk-range"></span></div>
+          <div><span class="label"><span lang="es">Por enlace</span><span lang="en">Per link</span></span><span class="num" id="tk-per"></span></div>
+          <div><span class="label"><span lang="es">Plazo</span><span lang="en">Schedule</span></span><span class="num" id="tk-days"></span></div>
+        </div>
+        </details>
+        <div class="stamp" aria-hidden="true"><span lang="es">Recibido</span><span lang="en">Received</span><b id="stamp-folio"></b></div>
+      </div>
+      <p class="label tk-note"><span lang="es">Estimación indicativa en balboas (B/.). La oferta formal se define después del levantamiento.</span><span lang="en">Indicative estimate in balboas (B/.). The formal quote follows the site survey.</span></p>
+    </aside>
+  </div>
+</main>
+<dt-footer></dt-footer>
+</body>
+</html>

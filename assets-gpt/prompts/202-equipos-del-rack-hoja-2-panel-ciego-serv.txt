@@ -1,0 +1,24 @@
+ID: 202   ·   PACK 2: Rack fotorreal   ·   PRIORIDAD 0
+TÍTULO: Equipos del rack, hoja 2 (panel ciego, servidor 2U, UPS 2U)
+ADJUNTAR (en este orden): assets-gpt/refs/REF-A2-sheet2.png
+GUARDAR COMO: assets-gpt/out/02-rack/202-rack-sheet2.png
+USO: Igual que la hoja 1, para los equipos de la parte baja del rack.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: You moved or changed elements. Redo it, keeping every bay, LED and vent identical to the plan.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+The attached image is a LAYOUT PLAN, not a style reference. It shows three rack equipment faceplates stacked vertically on a flat gray canvas: a 1U blank filler panel, a 2U server with 12 drive bays and a 2U UPS with a display. RE-RENDER THIS EXACT LAYOUT as a photorealistic, perfectly orthographic FRONT ELEVATION (dead-on, zero perspective).
+
+STRICT RULES: keep every faceplate in exactly the same position, height and width; keep every bay, LED, slot, vent, display and button in exactly the same position, size and count (12 drive bays stay 12, the vents stay 12). Keep the thin dark gaps and the flat gray background. No rack posts, cables, text, numbers or logos; the display shows only abstract glowing green shapes, never readable digits.
+
+WHAT TO CHANGE: only the surface quality. Anodized graphite-black metal, matte black plastic, chamfered edges with thin bevel highlights, drive-bay carriers with real depth and tiny glowing green LEDs, a UPS display with a soft green glow and a believable LCD pixel structure, a power button with a metal ring, real vent slots with depth, screws with slots in the rack ears, subtle ambient occlusion, faint micro scratches. Even, flat, soft lighting.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

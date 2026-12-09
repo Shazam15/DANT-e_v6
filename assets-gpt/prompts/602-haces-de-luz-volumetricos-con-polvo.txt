@@ -1,0 +1,16 @@
+ID: 602   ·   PACK 6: Atmósfera y fondos   ·   PRIORIDAD 2
+TÍTULO: Haces de luz volumétricos con polvo
+ADJUNTAR (en este orden): (nada)
+GUARDAR COMO: assets-gpt/out/06-atmosfera/602-shafts.png
+USO: Capa de luz que se mezcla con 'screen' sobre escenas, portadas y la película. Un solo archivo, cero peso extra de vídeo.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The background must be pure black everywhere, including the corners.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (REAL PHOTOGRAPH OF LIGHT). This is a real long-exposure or real-optics photograph of a light phenomenon captured against a pure black space, to be blended onto other images with a screen/add blend mode. This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+BACKGROUND: PURE BLACK (#000000) filling the whole canvas including the corners; the content consists ONLY of light: glows, streaks, particles, haze, exactly as a real camera would capture them. No solid objects, no surfaces, no ground, no horizon, no text.
+COLORS: warm orange #FF6A2B, amber #FFB561, aqua #5FD0C8 and soft white only. Smooth natural falloff to pure black toward the edges (never a visible edge or frame).
+
+A real photograph of three soft diagonal volumetric light shafts in warm amber (#FFB561) coming from the upper left, with fine dust particles floating inside the beams, strongest at the top left and fading to black before the center.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

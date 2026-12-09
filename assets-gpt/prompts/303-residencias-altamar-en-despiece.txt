@@ -1,0 +1,21 @@
+ID: 303   ·   PACK 3: Familia de edificios y skyline   ·   PRIORIDAD 1
+TÍTULO: Residencias Altamar en despiece
+ADJUNTAR (en este orden): assets-gpt/refs/altamar.png
+GUARDAR COMO: assets-gpt/out/03-edificios/303-altamar-exploded.png
+USO: Proyectos: el segundo caso, con el mismo tratamiento que Versalles.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The five blocks must be perfectly parallel and aligned, with clear empty gaps.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached image as the exact style and camera reference.
+Create a PHOTOGRAPH of a real, physical EXPLODED architectural scale model of this slim 16-story residential tower, split into FIVE horizontal blocks that levitate above one another (no visible supports) along one vertical axis with equal clear empty gaps (about 10% of a block's height): (1) a landscaped plinth with a basement-parking cutaway, (2) floors 1-5, (3) floors 6-10, (4) floors 11-15, (5) the penthouse and roof garden. Balconies, glass railings and warm amber apartment lights as in the reference. Same isometric camera for all blocks, blocks perfectly parallel and aligned. No cables, no people, no text. Subject centered with an 8% margin.
+
+Canvas: tall portrait 2:3.
+================ COPIAR HASTA AQUÍ ================

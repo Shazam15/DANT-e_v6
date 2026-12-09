@@ -1,0 +1,7 @@
+@import "./site.css";
+@layer block {
+  .nf { min-block-size: calc(100svh - 12rem); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--space-l); align-items: center; padding-block: var(--space-xl); }
+  .nf-art { inline-size: 100%; block-size: auto; filter: drop-shadow(0 24px 32px rgb(0 0 0 / .7)); }
+  .nf-copy { display: grid; gap: var(--space-s); justify-items: start; }
+  @media (max-width: 800px) { .nf { grid-template-columns: 1fr; } }
+}

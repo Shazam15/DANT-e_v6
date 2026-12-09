@@ -1,0 +1,12 @@
+ID: 905   ·   PACK 9: Materiales y entorno   ·   PRIORIDAD 3
+TÍTULO: Panorama de iluminación de estudio
+ADJUNTAR (en este orden): (nada)
+GUARDAR COMO: assets-gpt/out/09-materiales/905-studio-env.png
+USO: Mapa de entorno para los reflejos metálicos (no se muestra).
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Keep everything dark except the three light sources.
+
+================ COPIAR DESDE AQUÍ ================
+A photographic reference of the inside of a dark photography studio, no people: a large rectangular white softbox glowing at the upper left, a thinner cool-blue strip light at the lower right, a faint warm bounce card in the center, everything else deep black with smooth falloff, no text.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

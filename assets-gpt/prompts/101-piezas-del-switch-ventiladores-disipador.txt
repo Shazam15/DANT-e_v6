@@ -1,0 +1,29 @@
+ID: 101   ·   PACK 1: Objetos héroe (switch, plug, cables)   ·   PRIORIDAD 0
+TÍTULO: Piezas del switch (ventiladores, disipadores, fuente, SFP)
+ADJUNTAR (en este orden): (generado antes) id 000  |  assets-gpt/refs/tray.png  |  assets-gpt/refs/board.png  |  assets-gpt/refs/lid.png
+GUARDAR COMO: assets-gpt/out/01-objetos/101-switch-parts.png
+USO: Piezas que orbitan al switch cuando se abre en el hero. Yo las recorto una a una.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Each object must be completely inside its own cell and must not touch the cell border or another object.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached images as the exact camera angle, scale logic, lighting and material reference (same three-quarter view from above).
+Create ONE photograph of EIGHT separate real hardware components of a 1U network switch, placed on the backdrop in a clean 4 x 2 grid. Each component sits fully inside its own cell with generous empty space (at least 12% of the cell size) around it, all at the same three-quarter angle and at consistent real-world scale:
+1. A square 40mm black cooling fan module with an orange-red wiring harness and small connector.
+2. A second identical fan module rotated 90 degrees to show its other side.
+3. A wide finned aluminum heatsink block with fine parallel fins.
+4. A second, smaller finned heatsink.
+5. A compact internal power supply (silver metal box, honeycomb vent grille, short black power cable).
+6. An SFP+ optical transceiver (silver body, orange pull-tab bail).
+7. A 4-port RJ45 stacked jack cage with metal shield.
+8. A green circuit-board fragment densely populated with tiny black chips, gold capacitors and gold vias.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

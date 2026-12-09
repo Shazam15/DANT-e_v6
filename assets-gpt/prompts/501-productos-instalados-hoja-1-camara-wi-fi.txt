@@ -1,0 +1,27 @@
+ID: 501   ·   PACK 5: Universo Servicios   ·   PRIORIDAD 1
+TÍTULO: Productos instalados, hoja 1 (cámara, Wi-Fi, toma, fibra, bandeja)
+ADJUNTAR (en este orden): (generado antes) id 000  |  assets-gpt/refs/plug.png
+GUARDAR COMO: assets-gpt/out/05-servicios/501-products-sheet-1.png
+USO: Servicios: 'Lo que instalamos' por fin muestra lo que se vende.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Each object must be completely inside its own cell and must not touch the cell border.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached images as the exact material and lighting reference.
+Create ONE photograph of SIX separate real pieces of structured-cabling and low-voltage hardware placed on the backdrop in a 3 x 2 grid, each fully inside its own cell with generous empty space, same three-quarter view and lighting, plausible relative scale:
+1. A ceiling-mounted dome IP security camera: white-and-graphite dome, tinted black glass bubble, a faint lens glint, a short orange Ethernet pigtail.
+2. A bullet-style IP camera on a wall bracket.
+3. A ceiling Wi-Fi access point: a low white disc with a small status LED ring glowing aqua.
+4. A wall outlet faceplate with a dual RJ45 keystone insert (one orange patch cord plugged into the left port) mounted in a small piece of white drywall wall.
+5. A wall-mounted fiber distribution enclosure with its door open: black metal box, a splice tray with coiled aqua fibers and six duplex LC adapters.
+6. A galvanized steel ladder cable tray segment carrying a loose bundle of orange, aqua and black cables with black velcro straps.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

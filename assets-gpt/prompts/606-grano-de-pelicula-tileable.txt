@@ -1,0 +1,12 @@
+ID: 606   ·   PACK 6: Atmósfera y fondos   ·   PRIORIDAD 3
+TÍTULO: Grano de película (tileable)
+ADJUNTAR (en este orden): (nada)
+GUARDAR COMO: assets-gpt/out/06-atmosfera/606-grain.png
+USO: Capa de grano sobre todo el sitio para unificar las imágenes.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The background must be pure black everywhere, including the corners.
+
+================ COPIAR DESDE AQUÍ ================
+A real scan of fine analog film grain, monochrome, mid-gray average (#808080), uniform over the whole square, no pattern, no gradient, no vignette, no objects (I will make it seamless afterwards).
+
+Canvas: square 1:1.
+================ COPIAR HASTA AQUÍ ================

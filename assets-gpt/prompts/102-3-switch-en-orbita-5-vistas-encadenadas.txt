@@ -1,0 +1,21 @@
+ID: 102-3   ·   PACK 1: Objetos héroe (switch, plug, cables)   ·   PRIORIDAD 1
+TÍTULO: Switch en órbita (5 vistas encadenadas) (3)
+ADJUNTAR (en este orden): (generado antes) id 102-2
+GUARDAR COMO: assets-gpt/out/01-objetos/102-switch-orbit-3.png
+USO: Secuencia de 5 vistas del switch cerrado girando. Con flujo óptico entre vistas, el scroll lo hace rotar como si fuera 3D.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The object must keep exactly the same scale and vertical position as the previous view; only its rotation changes.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+This is VIEW 3. Use the previously generated image as the exact reference for the object.
+Show the SAME closed 1U 48-port network switch (brushed-aluminum vented lid, silver front panel with two rows of 24 RJ45 ports, four SFP+ cages on the right, an orange pull-tab on the right ear) rotated around its vertical axis. The camera is on a fixed tripod; the object turns. This view is rotated 40 degrees clockwise (seen from above) from view 1, so each view reveals a bit more of the right side of the chassis (rack ear, side vents). Keep the object at exactly the same size and the same position in the frame as in the previous views, centered with an 8% margin. Same lighting direction in the image (the light does not turn with the object).
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

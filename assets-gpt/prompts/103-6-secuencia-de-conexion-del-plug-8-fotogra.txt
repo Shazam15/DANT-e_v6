@@ -1,0 +1,21 @@
+ID: 103-6   ·   PACK 1: Objetos héroe (switch, plug, cables)   ·   PRIORIDAD 1
+TÍTULO: Secuencia de conexión del plug (8 fotogramas) (6)
+ADJUNTAR (en este orden): (generado antes) id 103-5
+GUARDAR COMO: assets-gpt/out/01-objetos/103-plugin-6.png
+USO: Microanimación: el plug entra al puerto y se enciende el LED. La reproduzco con el scroll o al pasar el cursor sobre los botones de cotizar.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Only the distance between plug and jack changes between frames; the camera, the jack and the lighting stay identical.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+FRAME 6: use the previous frame as the exact reference.
+Macro product photograph, camera fixed at the same position and angle in all 8 frames. A black 1U copper patch panel section with ONE RJ45 jack in the center of the frame (the other jacks are blurred out of focus on both sides) and an orange Cat6A patch-cord plug (transparent body, gold contacts, orange strain-relief boot) approaching the jack from the lower right along a straight line. In this frame the plug tip is 2 mm, touching the port opening from the jack opening. The status LED above the jack is off. Everything else is identical to the other frames: same camera, same plug orientation, same lighting, same background.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

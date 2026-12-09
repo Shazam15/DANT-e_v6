@@ -1,0 +1,27 @@
+ID: 301   ·   PACK 3: Familia de edificios y skyline   ·   PRIORIDAD 0
+TÍTULO: Versalles en despiece, iluminado
+ADJUNTAR (en este orden): assets-gpt/refs/model.png
+GUARDAR COMO: assets-gpt/out/03-edificios/301-versalles-exploded-lit.png
+USO: Los 5 niveles flotan y se separan; la red se dibuja encima. Sustituye al edificio isométrico vectorial del hero y de Proyectos.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The five layers must be perfectly parallel, vertically aligned, with clear empty gaps between them.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached image as the exact style and camera reference (same architectural-model look, same camera angle, same material language: white-ivory 3D-printed or basswood model, glass atrium, miniature palm trees, shop fronts).
+Create a PHOTOGRAPH of a real, physical EXPLODED architectural presentation scale model of a modern three-level shopping center, split into FIVE separate horizontal layers that levitate above one another (no visible rods, wires or supports) along one shared vertical axis, with equal clear empty gaps between them (each gap about 15% of one floor's height, with only the gray background visible in the gap):
+1. Bottom layer: a thin landscaped plinth with a drop-off driveway, parking bays and miniature palm trees.
+2. Ground-floor level: a complete shop level with 40 identical small shop units around a long central corridor, glass shopfronts, a central open void.
+3. First level: another full shop level with shop units on both sides, two escalator openings, glass balustrades.
+4. Second level: a smaller upper level with a food-court area, tables as tiny blocks, glass balustrade.
+5. Top layer: the curved, wing-shaped roof with a long skylight strip, lifted above everything.
+Every layer is complete, perfectly parallel to the others and aligned on the same vertical axis. Same isometric angle for all layers: camera about 30 degrees above the horizon, rotated about 35 degrees from the long façade. Floors are open at the top so their interior is visible. The shop interiors glow a subtle warm amber (#FFB561). No cables, no pipes, no people, no text. Subject centered with an 8% margin.
+
+Canvas: tall portrait 2:3.
+================ COPIAR HASTA AQUÍ ================

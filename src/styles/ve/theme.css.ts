@@ -1,0 +1,97 @@
+// Tokens de diseño de DANT-e como tema global de Vanilla Extract.
+// Los nombres de variable se mantienen (--color-bg, --step-3, --space-m…) para que todo el CSS del sitio siga funcionando.
+// Utopia: --step-* y --space-* son clamp() fluidos entre 360 y 1440 px (base 15–18 px, razón 1.2–1.333).
+import { createGlobalTheme, createGlobalThemeContract } from "@vanilla-extract/css";
+
+const values = {
+    color: {
+      "graphite-1": "#000000",
+      "graphite-2": "#0a0a0a",
+      "graphite-3": "#101010",
+      "graphite-4": "#171717",
+      "graphite-5": "#1f1f1f",
+      "graphite-6": "#2a2a2a",
+      "graphite-7": "#4a4a4a",
+      "graphite-8": "#6b6b6b",
+      "graphite-9": "#8a8a8a",
+      "graphite-10": "#a3a3a3",
+      "graphite-11": "#c4c4c4",
+      "graphite-12": "#fafafa",
+      "signal-3": "#1a1a1a",
+      "signal-6": "#8a8a8a",
+      "signal-9": "#ffffff",
+      "signal-10": "#e5e5e5",
+      "signal-11": "#f0f0f0",
+      "fiber-3": "#18353a",
+      "fiber-9": "#80d5cb",
+      "tia606-orange": "#ffae81",
+      "tia606-green": "#8cdaa9",
+      "tia606-purple": "#cea7f0",
+      "tia606-white": "#e9ecef",
+      "tia606-gray": "#bcc4c9",
+      "tia606-blue": "#87bcef",
+      "tia606-brown": "#d6a883",
+      "tia606-red": "#ffa599",
+      "stage-center": "#111111",
+      "stage-edge": "#0a0a0a",
+      "paper": "#eef1f3",
+      "ink": "#172029",
+      "bg": "var(--color-graphite-1)",
+      "surface": "var(--color-graphite-3)",
+      "line": "var(--color-graphite-6)",
+      "line-strong": "var(--color-graphite-8)",
+      "text": "var(--color-graphite-12)",
+      "text-muted": "var(--color-graphite-11)",
+      "text-faint": "var(--color-graphite-10)",
+      "accent": "var(--color-signal-9)",
+      "on-accent": "var(--color-graphite-1)",
+      "cable-orange": "#ff6a2b",
+      "cable-aqua": "#5fd0c8",
+    },
+    font: {
+      "display": "\"Inter Variable\", Inter, system-ui, \"Segoe UI\", Arial, sans-serif",
+      "mono": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, Consolas, monospace",
+    },
+    radius: {
+      "s": "0px",
+      "m": "0px",
+      "l": "0px",
+    },
+    duration: {
+      "fast": "140ms",
+      "base": "260ms",
+      "slow": "620ms",
+    },
+    easing: {
+      "out": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+    },
+    step: {
+      "0": "clamp(0.9375rem, 0.875rem + 0.2778vw, 1.125rem)",
+      "1": "clamp(1.125rem, 1.0001rem + 0.555vw, 1.4996rem)",
+      "2": "clamp(1.35rem, 1.1337rem + 0.9615vw, 1.999rem)",
+      "3": "clamp(1.62rem, 1.2718rem + 1.5477vw, 2.6647rem)",
+      "4": "clamp(1.944rem, 1.408rem + 2.3822vw, 3.552rem)",
+      "5": "clamp(2.3328rem, 1.5321rem + 3.5585vw, 4.7348rem)",
+      "6": "clamp(2.7994rem, 1.6286rem + 5.2032vw, 6.3115rem)",
+      "7": "clamp(3.3592rem, 1.6746rem + 7.4874vw, 8.4132rem)",
+      "n2": "clamp(0.651rem, 0.657rem + -0.0265vw, 0.6331rem)",
+      "n1": "clamp(0.7813rem, 0.7603rem + 0.0929vw, 0.844rem)",
+    },
+    space: {
+      "3xs": "clamp(0.2344rem, 0.2188rem + 0.0694vw, 0.2813rem)",
+      "2xs": "clamp(0.4688rem, 0.4375rem + 0.1389vw, 0.5625rem)",
+      "xs": "clamp(0.7031rem, 0.6563rem + 0.2083vw, 0.8438rem)",
+      "s": "clamp(0.9375rem, 0.875rem + 0.2778vw, 1.125rem)",
+      "m": "clamp(1.4063rem, 1.3125rem + 0.4167vw, 1.6875rem)",
+      "l": "clamp(1.875rem, 1.75rem + 0.5556vw, 2.25rem)",
+      "xl": "clamp(2.8125rem, 2.625rem + 0.8333vw, 3.375rem)",
+      "2xl": "clamp(3.75rem, 3.5rem + 1.1111vw, 4.5rem)",
+      "3xl": "clamp(5.625rem, 5.25rem + 1.6667vw, 6.75rem)",
+      "4xl": "clamp(8.4375rem, 7.875rem + 2.5vw, 10.125rem)",
+    },
+};
+
+// El contrato fija los nombres de variable (--color-bg, --step-3…) y da tipos a todo el CSS escrito en TS.
+export const vars = createGlobalThemeContract(values, (_value, path) => path.join("-"));
+createGlobalTheme(":root", vars, values);

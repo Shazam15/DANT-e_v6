@@ -1,0 +1,18 @@
+ID: 802   ·   PACK 8: Marca y sistema   ·   PRIORIDAD 2
+TÍTULO: Tarjeta para compartir (Open Graph)
+ADJUNTAR (en este orden): assets-gpt/refs/pairs.png
+GUARDAR COMO: assets-gpt/out/08-marca/802-og-card.png
+USO: Imagen de vista previa en WhatsApp, LinkedIn y buscadores.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: No text anywhere; keep the left 45% empty and black.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (REAL PHOTOGRAPH OF A SCENE). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, prime lens (24mm to 50mm as the scene needs), f/1.8 to f/4 where depth of field is shallow, natural film-like grain, low-key exposure, slight natural lens vignetting only at the extreme corners.
+LIGHT AND GRADE: dark, low-key grade; the light comes from real sources in the scene (warm amber practical lights #FFB561, cool blue ambient from LEDs and equipment); graphite and black base with exactly two saturated accents, orange #FF6A2B and aqua #5FD0C8.
+FORBIDDEN: no readable text, no letters, no numbers on signs or screens (screens show only abstract glows), no logos, no brand names, no watermarks, no recognizable faces (people appear only as silhouettes, from behind or cropped).
+FRAMING: a full scene filling the whole canvas to all edges, no transparency, no borders.
+
+A social-share hero image, no text: the right half shows a single glowing orange Cat6A cable and a thin aqua fiber cable twisting together across a pure black background with deep bokeh, entering from the right and ending in soft focus; the left 45% is empty black for overlaid text.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

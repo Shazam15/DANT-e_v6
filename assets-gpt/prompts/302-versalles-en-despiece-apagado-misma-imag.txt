@@ -1,0 +1,20 @@
+ID: 302   ·   PACK 3: Familia de edificios y skyline   ·   PRIORIDAD 0
+TÍTULO: Versalles en despiece, apagado (misma imagen sin luces)
+ADJUNTAR (en este orden): (generado antes) id 301
+GUARDAR COMO: assets-gpt/out/03-edificios/302-versalles-exploded-unlit.png
+USO: Estado 'apagado'. Entre 301 y 302 interpolo el encendido de la red piso por piso.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Everything must be in exactly the same position as the attached image; only the warm interior glow is removed.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached image as the exact reference: the exact same exploded model, the exact same layers, same positions, same camera, same size. Change only the lighting of the interiors: turn all the warm amber interior glows OFF so every shop interior is neutral and unlit, all materials neutral white and light gray, evenly lit by the studio key light. Do not move, resize or redesign anything.
+
+Canvas: tall portrait 2:3.
+================ COPIAR HASTA AQUÍ ================

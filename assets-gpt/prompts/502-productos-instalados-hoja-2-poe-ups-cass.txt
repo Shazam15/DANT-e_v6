@@ -1,0 +1,27 @@
+ID: 502   ·   PACK 5: Universo Servicios   ·   PRIORIDAD 2
+TÍTULO: Productos instalados, hoja 2 (PoE, UPS, cassette, tester, rack mural)
+ADJUNTAR (en este orden): (generado antes) id 000  |  (generado antes) id 501
+GUARDAR COMO: assets-gpt/out/05-servicios/502-products-sheet-2.png
+USO: Servicios y Cotizar: segunda tanda de producto para tarjetas y para el cotizador.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Each object must be completely inside its own cell and must not touch the cell border.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached images as the exact material, lighting and camera reference.
+Create ONE photograph of SIX separate real pieces of hardware placed on the backdrop in a 3 x 2 grid, each fully inside its own cell with generous empty space, same three-quarter view and lighting as the reference:
+1. A compact 8-port PoE switch, silver, with small LEDs.
+2. A small desktop UPS, black, with a green LED.
+3. A 1U rack-mounted fiber cassette tray pulled half out, with aqua duplex LC adapters.
+4. A wall-mounted 9U network cabinet (black steel, glass door ajar, a hint of equipment inside).
+5. A punch-down tool, a modular-plug crimper and a pair of cable cutters arranged together as a small tool kit.
+6. A reel of orange Cat6A cable on a plastic spool, with the free end pulled out and coiled.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

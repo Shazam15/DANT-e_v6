@@ -1,0 +1,22 @@
+/* Atmósfera fotográfica: grano global y luz cálida en los cierres. Solo decorativo. */
+body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none; background: url("../assets/photo/grain.webp") 0 0 / 192px; opacity: .07; mix-blend-mode: overlay; }
+.closing { position: relative; isolation: isolate; overflow: clip; }
+.closing::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("../assets/photo/602-shafts-1280.webp") 100% 0 / cover no-repeat; opacity: .38; mix-blend-mode: screen; pointer-events: none; }
+
+/* Pausa de animaciones (botón de la cabecera) */
+html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="off"] *::after { animation-play-state: paused !important; transition-duration: 0s !important; }
+.motion-btn { padding-inline: .7rem; font-size: .7rem; }
+
+.pairs { position: relative; isolation: isolate; }
+.pairs::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("../assets/photo/611-bg-datacenter-orange-1280.webp") center / cover; opacity: .16; mix-blend-mode: screen; pointer-events: none; }
+.values { position: relative; isolation: isolate; }
+.values::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("../assets/photo/608-bg-aisle-1280.webp") center / cover; opacity: .14; mix-blend-mode: screen; pointer-events: none; mask-image: linear-gradient(transparent, #000 30%); }
+body:has(#tipos) main { position: relative; isolation: isolate; }
+body:has(#tipos) main::before { content: ""; position: absolute; inset: 0 0 auto; block-size: 80vh; z-index: -1; background: url("../assets/photo/804-braid-pattern-1280.webp") center / cover; opacity: .22; mask-image: linear-gradient(#000, transparent); pointer-events: none; }
+
+/* Enchufe que entra con el scroll (cierres) */
+.closing > :not(.plug) { position: relative; z-index: 1; }
+.plug { position: absolute; inset-block: 0; inset-inline-end: 0; inline-size: min(62%, 900px); z-index: 0; pointer-events: none; mask-image: linear-gradient(90deg, transparent, #000 45%); }
+.plug img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: contain; object-position: right center; opacity: 0; }
+.plug img:first-child { opacity: 1; }
+@media (max-width: 800px) { .plug { opacity: .4; inline-size: 100%; } }

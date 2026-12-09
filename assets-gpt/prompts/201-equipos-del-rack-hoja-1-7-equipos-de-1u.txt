@@ -1,0 +1,28 @@
+ID: 201   ·   PACK 2: Rack fotorreal   ·   PRIORIDAD 0
+TÍTULO: Equipos del rack, hoja 1 (7 equipos de 1U)
+ADJUNTAR (en este orden): assets-gpt/refs/REF-A2-sheet1.png
+GUARDAR COMO: assets-gpt/out/02-rack/201-rack-sheet1.png
+USO: Sustituye 1:1 mis renders vectoriales del rack. Mis cables, LED y pulsos animados siguen encima.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: You moved or changed elements. Redo it, keeping every port position and count identical to the plan.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+The attached image is a LAYOUT PLAN, not a style reference. It shows network rack equipment faceplates stacked vertically on a flat gray canvas, each one spanning the full width of the image. RE-RENDER THIS EXACT LAYOUT as a photorealistic, perfectly orthographic FRONT ELEVATION (dead-on, zero perspective), the way a high-end product catalogue photographs a rack unit straight from the front.
+
+STRICT RULES, nothing may change:
+- Keep every faceplate in exactly the same position, height and width as in the plan; they still touch the left and right edges of the image.
+- Keep every port, jack, LED, slot, drive bay, vent, display and button in exactly the same position, size and count as in the plan. Do not add, remove, merge, move or resize any element. A row of 24 jacks stays 24.
+- Keep the thin dark gaps between devices and the flat gray background below the last device.
+- Do not add rack posts, cables, patch cords, shadows on the background, text, numbers or logos. Port numbers become tiny blank marks.
+
+WHAT TO CHANGE: only the surface quality. Real hardware: satin brushed aluminum with fine horizontal grain on the silver switch plate; anodized graphite-black metal and matte black plastic on the black panels; chamfered edges with thin bright bevel highlights; recessed RJ45 ports with real gold contacts and visible depth; tiny LEDs that glow softly (green, amber); aqua polymer LC adapters with visible ferrules; real screws with slots in the rack ears; subtle ambient occlusion in the recesses; very faint fingerprints and micro scratches. Even, flat, soft lighting so no strong shadow crosses a faceplate.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

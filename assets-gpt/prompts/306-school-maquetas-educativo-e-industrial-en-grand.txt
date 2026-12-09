@@ -1,0 +1,21 @@
+ID: 306-school   ·   PACK 3: Familia de edificios y skyline   ·   PRIORIDAD 2
+TÍTULO: Maquetas Educativo e Industrial (en grande) (school)
+ADJUNTAR (en este orden): assets-gpt/refs/model.png  |  assets-gpt/refs/altamar.png  |  assets-gpt/refs/brisas.png
+GUARDAR COMO: assets-gpt/out/03-edificios/306-school.png
+USO: Tarjetas de tipo de edificio en Cotizar y Servicios, en grande.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Keep exactly the camera angle and material look of the attached references.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached images as the exact style reference: same architectural-presentation-model style, same white-ivory material, same warm-lit interiors, same landscaping, same cutaway approach, same camera angle and scale logic.
+Create ONE photograph of a real, physical architectural cutaway scale model of a three-story school campus building with a central covered courtyard, a long classroom wing with identical windows, an open gym volume, a small sports court, miniature trees; cutaway so classrooms and corridors are visible. No people, no text, no cables. Subject centered with an 8% margin.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

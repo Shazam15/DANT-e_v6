@@ -1,0 +1,15 @@
+/* COMPOSITION (CUBE CSS): diseños de Every Layout sobre los espacios fluidos de Utopia. Sin color ni tipografía. */
+.wrapper { inline-size: 100%; max-inline-size: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
+.region { padding-block: var(--region-space, var(--space-3xl)); }
+.stack { display: flex; flex-direction: column; justify-content: flex-start; }
+.stack > * + * { margin-block-start: var(--stack-space, var(--space-s)); }
+.cluster { display: flex; flex-wrap: wrap; align-items: center; justify-content: var(--cluster-justify, flex-start); gap: var(--cluster-space, var(--space-s)); }
+.sidebar { display: flex; flex-wrap: wrap; gap: var(--sidebar-space, var(--space-m)); }
+.sidebar > :first-child { flex-basis: var(--sidebar-width, 20rem); flex-grow: 1; }
+.sidebar > :last-child { flex-basis: 0; flex-grow: 999; min-inline-size: var(--sidebar-min, 50%); }
+.switcher { display: flex; flex-wrap: wrap; gap: var(--switcher-space, var(--space-m)); }
+.switcher > * { flex-grow: 1; flex-basis: calc((var(--switcher-threshold, 36rem) - 100%) * 999); }
+.auto-grid { display: grid; gap: var(--grid-space, var(--space-s)); grid-template-columns: repeat(auto-fit, minmax(min(var(--grid-min, 16rem), 100%), 1fr)); }
+.cover { display: flex; flex-direction: column; min-block-size: var(--cover-min, 100svh); }
+.cover > .cover-centered { margin-block: auto; }
+.center { box-sizing: content-box; max-inline-size: var(--center-measure, 60ch); margin-inline: auto; }

@@ -1,0 +1,12 @@
+ID: 804   ·   PACK 8: Marca y sistema   ·   PRIORIDAD 3
+TÍTULO: Fondo de cables trenzados (foto; lo hago continuo yo)
+ADJUNTAR (en este orden): (nada)
+GUARDAR COMO: assets-gpt/out/08-marca/804-braid-pattern.png
+USO: Fondo sutil para Cotizar y el pie de página.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Keep it dark and low contrast, with no focal point.
+
+================ COPIAR DESDE AQUÍ ================
+An overhead photograph of many real thin cables, dim orange, aqua and gray, densely braided and twisting diagonally across the whole frame on a pure-black surface, evenly distributed, low contrast and dark so that text can sit on top, no focal point, no vignette (I will make it seamless afterwards).
+
+Canvas: square 1:1.
+================ COPIAR HASTA AQUÍ ================

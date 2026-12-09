@@ -1,0 +1,19 @@
+ID: 503-design   ·   PACK 5: Universo Servicios   ·   PRIORIDAD 1
+TÍTULO: Escenas del proceso (diseño, instalación, entrega) (design)
+ADJUNTAR (en este orden): assets-gpt/refs/field-certification.png  |  assets-gpt/refs/patch-install.png
+GUARDAR COMO: assets-gpt/out/05-servicios/503-process-design.png
+USO: Pasos 1, 2 y 4 de la lista iluminada de Servicios.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: No readable text anywhere; no faces.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (REAL PHOTOGRAPH OF A SCENE). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, prime lens (24mm to 50mm as the scene needs), f/1.8 to f/4 where depth of field is shallow, natural film-like grain, low-key exposure, slight natural lens vignetting only at the extreme corners.
+LIGHT AND GRADE: dark, low-key grade; the light comes from real sources in the scene (warm amber practical lights #FFB561, cool blue ambient from LEDs and equipment); graphite and black base with exactly two saturated accents, orange #FF6A2B and aqua #5FD0C8.
+FORBIDDEN: no readable text, no letters, no numbers on signs or screens (screens show only abstract glows), no logos, no brand names, no watermarks, no recognizable faces (people appear only as silhouettes, from behind or cropped).
+FRAMING: a full scene filling the whole canvas to all edges, no transparency, no borders.
+
+Use the attached images as the exact reference for realism, darkness, color grading and orange/aqua accent usage.
+Cinematic documentary photograph, 35mm look. Scene: gloved-free hands resting on a matte black desk, one holding a stylus over a tablet whose screen shows an abstract glowing line drawing of a building floor plan in aqua lines on near-black (no text, no numbers), a roll of architectural drawings and a small scale ruler beside it, one orange cable lying across the desk. Only hands and forearms are visible.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

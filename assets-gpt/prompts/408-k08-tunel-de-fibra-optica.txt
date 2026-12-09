@@ -1,0 +1,19 @@
+ID: 408   ·   PACK 4: Película de scroll: el viaje de la señal   ·   PRIORIDAD 2
+TÍTULO: K08 · Túnel de fibra óptica
+ADJUNTAR (en este orden): (generado antes) id 407
+GUARDAR COMO: assets-gpt/out/04-pelicula/408-K08-fiber-tunnel.png
+USO: Fotograma clave de la película 'El viaje de la señal': el scroll desciende desde el edificio hasta el puerto y llega a la tienda. Entre fotogramas interpolo con profundidad (Depth Anything V2) y flujo óptico; la abertura central oculta el corte. Cada imagen también sirve sola como fondo con paralaje.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The dark (or bright) aperture must be exactly at the center of the frame; keep the same color grade as the attached image.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (REAL PHOTOGRAPH OF A SCENE). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, prime lens (24mm to 50mm as the scene needs), f/1.8 to f/4 where depth of field is shallow, natural film-like grain, low-key exposure, slight natural lens vignetting only at the extreme corners.
+LIGHT AND GRADE: dark, low-key grade; the light comes from real sources in the scene (warm amber practical lights #FFB561, cool blue ambient from LEDs and equipment); graphite and black base with exactly two saturated accents, orange #FF6A2B and aqua #5FD0C8.
+FORBIDDEN: no readable text, no letters, no numbers on signs or screens (screens show only abstract glows), no logos, no brand names, no watermarks, no recognizable faces (people appear only as silhouettes, from behind or cropped).
+FRAMING: a full scene filling the whole canvas to all edges, no transparency, no borders.
+
+Use the attached image as continuity reference. The copper tunnel has turned into optical fiber: we look down the axis of a single aqua glass fiber core, its walls glowing aqua, tiny bright beads of light (data pulses) travelling along it toward the viewer and away, the vanishing point a blazing white-aqua light at the EXACT CENTER of the frame. Symmetrical, cinematic, no text.
+Keep the exact same time of day, color grade and level of realism as the attached image.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

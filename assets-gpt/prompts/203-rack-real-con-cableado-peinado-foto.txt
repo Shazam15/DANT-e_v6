@@ -1,0 +1,19 @@
+ID: 203   ·   PACK 2: Rack fotorreal   ·   PRIORIDAD 1
+TÍTULO: Rack real con cableado peinado (foto)
+ADJUNTAR (en este orden): assets-gpt/refs/field-certification.png  |  assets-gpt/refs/patch-install.png
+GUARDAR COMO: assets-gpt/out/02-rack/203-rack-dressed-photo.png
+USO: Servicios (paso Entrega) y la escena 5 de la película. Muestra cómo se ve el trabajo bien hecho.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: No readable text anywhere, labels are blank.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (REAL PHOTOGRAPH OF A SCENE). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, prime lens (24mm to 50mm as the scene needs), f/1.8 to f/4 where depth of field is shallow, natural film-like grain, low-key exposure, slight natural lens vignetting only at the extreme corners.
+LIGHT AND GRADE: dark, low-key grade; the light comes from real sources in the scene (warm amber practical lights #FFB561, cool blue ambient from LEDs and equipment); graphite and black base with exactly two saturated accents, orange #FF6A2B and aqua #5FD0C8.
+FORBIDDEN: no readable text, no letters, no numbers on signs or screens (screens show only abstract glows), no logos, no brand names, no watermarks, no recognizable faces (people appear only as silhouettes, from behind or cropped).
+FRAMING: a full scene filling the whole canvas to all edges, no transparency, no borders.
+
+Use the attached images as the exact reference for realism, darkness and color grading.
+A photograph of the front of a real, well-dressed 42U network rack in a dark telecom room, camera slightly from the right at 20 degrees, shallow depth of field focused on the middle of the rack. Dozens of orange Cat6A patch cords combed perfectly into neat vertical bundles with black velcro straps, each cord ending in a labeled flag (blank labels), horizontal cable managers, a silver 48-port switch with tiny green LEDs, an aqua fiber patch panel, cool blue ambient light with a warm spill from the left. No people, no text.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

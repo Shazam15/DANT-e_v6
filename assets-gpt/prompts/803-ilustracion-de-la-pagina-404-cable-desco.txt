@@ -1,0 +1,21 @@
+ID: 803   ·   PACK 8: Marca y sistema   ·   PRIORIDAD 2
+TÍTULO: Ilustración de la página 404 (cable desconectado)
+ADJUNTAR (en este orden): assets-gpt/refs/plug.png
+GUARDAR COMO: assets-gpt/out/08-marca/803-404-unplugged.png
+USO: Página 404 con personalidad: 'Este cable no lleva a ninguna parte'.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Keep the composition minimal with lots of empty space; no text.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the attached image as the exact material reference.
+An orange Cat6A patch cord whose plug floats loose a few centimeters in front of an empty RJ45 jack set in a small black panel, the cord making a playful curve, a tiny spark of aqua light between plug and jack, as if the connection was just interrupted. Calm, minimal, centered composition with a lot of empty space.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

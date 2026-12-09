@@ -1,0 +1,11 @@
+/* Orden de capas (CUBE CSS). Lo posterior gana; las excepciones van al final con atributos [data-*]. */
+@layer reset, vendor, tokens, composition, utility, block, exception;
+@import "../../node_modules/missing.css/dist/missing.css" layer(vendor);
+@import "./reset.css" layer(reset);
+@import "./compositions.css" layer(composition);
+@import "./utilities.css" layer(utility);
+@import "./base.css" layer(block);
+@import "./sections.css" layer(block);
+@import "./building.css" layer(block);
+@import "./exceptions.css" layer(exception);
+@import "./atmosphere.css" layer(block);

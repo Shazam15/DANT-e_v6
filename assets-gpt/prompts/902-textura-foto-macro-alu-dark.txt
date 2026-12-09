@@ -1,0 +1,12 @@
+ID: 902   ·   PACK 9: Materiales y entorno   ·   PRIORIDAD 3
+TÍTULO: Textura (foto macro): alu-dark
+ADJUNTAR (en este orden): (nada)
+GUARDAR COMO: assets-gpt/out/09-materiales/902-tex-alu-dark.png
+USO: Capa de material en mi pipeline de realismo (se multiplica sobre equipos y cables).
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: The material must fill the whole frame evenly, with no edges, shadows or vignette.
+
+================ COPIAR DESDE AQUÍ ================
+A real macro photograph of a material sample shot straight from above, uniform even lighting, no shadows, no vignette, no objects, no text, the material filling the entire frame to every edge (I will make it seamless afterwards): anodized graphite-black brushed metal, fine horizontal grain, very dark.
+
+Canvas: square 1:1.
+================ COPIAR HASTA AQUÍ ================

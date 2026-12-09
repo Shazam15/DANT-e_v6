@@ -1,0 +1,17 @@
+ID: 701   ·   PACK 7: Planos de línea (blueprint)   ·   PRIORIDAD 2
+TÍTULO: Rack en isométrico (despiece lineal)
+ADJUNTAR (en este orden): (nada)
+GUARDAR COMO: assets-gpt/out/07-planos/701-line-rack-iso.png
+USO: Paso 'Diseño' de Servicios y divisores de sección. Se dibujan con trazo animado (stroke-dashoffset) tras trazarlas en vector.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Overhead photograph of a real printed drawing, white ink on black paper, exactly one hand-drawn orange marker line, no text.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (REAL PHOTOGRAPH OF A PRINTED DRAWING). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+SUBJECT: an overhead photograph of a real technical drawing printed in thin white ink on matte black paper lying flat on a dark desk, with visible paper fibers and a very slight ink texture, lit by a soft light from the upper left, and ONE hand-drawn orange (#FF6A2B) marker line over the drawing that traces the cable route. The paper fills the whole frame, edges not visible.
+DRAWING STYLE: isometric projection (30 degrees), uniform thin lines, no shading, no fills; dashed construction lines in dim gray allowed.
+FORBIDDEN: no text, no numbers, no dimensions, no labels, no title block, no logos.
+
+The printed drawing is an isometric exploded line drawing of a network rack: the empty frame with its two posts and, floating beside it in a column, eight equipment units (switches, patch panels, a server, a UPS) drawn as plain boxes with port rows as fine dashes, with dashed construction lines showing where each unit slides in. The orange accent line traces one cable from a switch port up to a patch panel port.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

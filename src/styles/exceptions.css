@@ -1,0 +1,15 @@
+/* EXCEPTION (CUBE CSS): variaciones por atributo y neutralización de Missing CSS donde choca con el diseño de DANT-e. */
+
+/* Missing CSS limita <main> a una línea de lectura y separa header/footer: aquí la composición manda. */
+main { max-inline-size: none; padding-block-start: 0; }
+header, footer, section + section { margin-block: 0; }
+html { line-height: normal; scrollbar-color: auto; scrollbar-width: auto; }
+html * { scrollbar-color: auto; scrollbar-width: auto; }
+a:not([class]) { text-decoration-style: solid; }
+nav a { text-decoration: none; }
+details > summary { cursor: pointer; }
+
+/* Variaciones por estado, siempre con atributos de datos */
+[data-state="on"] { --_on: 1; }
+[hidden] { display: none !important; }
+figure, blockquote { border: 0; padding: 0; background: none; box-shadow: none; }

@@ -1,0 +1,21 @@
+ID: 000   ·   PACK 0: Ancla de estilo   ·   PRIORIDAD 0
+TÍTULO: Tablero de ancla de estilo
+ADJUNTAR (en este orden): assets-gpt/refs/lid.png  |  assets-gpt/refs/board.png  |  assets-gpt/refs/plug.png  |  assets-gpt/refs/pairs.png
+GUARDAR COMO: assets-gpt/out/00-ancla/000-style-anchor.png
+USO: Se adjunta además de la referencia propia en TODAS las series de objetos para fijar materiales, luz y paleta. Genéralo primero.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Keep exactly the lighting direction and orange/aqua accent colors of the attached references.
+
+================ COPIAR DESDE AQUÍ ================
+STYLE BIBLE (PHOTOGRAPH OF A REAL OBJECT). This must look like a real photograph taken with a real camera: NOT a 3D render, NOT CGI, NOT an illustration, NOT a painting, NOT an AI-smoothed image. Natural sensor noise at pixel level, true optical depth of field, real-world micro-imperfections (tiny scratches, faint fingerprints, dust specks, slight color variation between parts, uneven wear), physically correct reflections and shadows, natural color science. Avoid the plastic AI sheen, avoid perfect symmetry, avoid over-smoothed surfaces and avoid any video-game look.
+CAMERA: full-frame mirrorless camera, 85mm macro lens at f/8, ISO 100, focus-stacked so the whole subject is sharp, minimal perspective distortion, subject centered with an 8% empty margin on every side, nothing cropped.
+LIGHTING: studio strobe through one large softbox at the upper left (about 45 degrees above, 35 degrees left of the camera), a small cool-blue strip light as a rim light from behind on the right, very low fill, deep falloff.
+MATERIALS (true material response): satin brushed aluminum with anisotropic highlights along the grain; anodized graphite-black metal; matte black plastic; translucent aqua polymer for optical fiber (#5FD0C8); cable jackets in vivid safety orange (#FF6A2B) with a soft sheen; gold-plated contacts with specular glints.
+PALETTE: neutral graphite, black and silver, with only two accent colors, orange #FF6A2B and aqua #5FD0C8. No other saturated colors, except tiny status LEDs (green and amber).
+FORBIDDEN: no text, no letters, no numbers, no logos, no brand names, no watermarks (labels are blank and unprinted). No people unless the prompt asks for hands.
+BACKGROUND: a seamless uniform mid-gray (#808080) paper backdrop, lit so evenly that it renders as flat gray across the whole canvas: no gradient, no visible floor line, no cast shadow on the backdrop, no reflection, no vignette. Do NOT make the background transparent and do NOT draw a checkerboard.
+
+Use the four attached images as the exact material and lighting reference.
+Create ONE hero still life that combines their visual language: on the flat gray background, a small group of hardware arranged diagonally: a brushed-aluminum 1U network switch chassis (seen from a three-quarter angle), an orange Cat6A cable with RJ45 plug resting across it, a short length of aqua optical fiber with an LC connector, and a loose circuit-board fragment with a finned heatsink. Same camera angle, same key-light direction, same orange and aqua accent colors and same material finish as the references. This image will be used as the master style board for dozens of other images, so make the materials, edge highlights and contact-shadow-free isolation as clean and consistent as possible.
+
+Canvas: wide landscape 3:2.
+================ COPIAR HASTA AQUÍ ================

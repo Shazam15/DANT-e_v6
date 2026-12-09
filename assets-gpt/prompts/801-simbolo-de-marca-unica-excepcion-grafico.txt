@@ -1,0 +1,12 @@
+ID: 801   ·   PACK 8: Marca y sistema   ·   PRIORIDAD 2
+TÍTULO: Símbolo de marca (única excepción: gráfico, no foto)
+ADJUNTAR (en este orden): assets-gpt/refs/dante-a1.png
+GUARDAR COMO: assets-gpt/out/08-marca/801-brand-mark.png
+USO: Logo vectorizable (yo lo trazo), favicon y Open Graph. El texto lo pongo yo con Inter.
+SI FALLA, REENVÍA SOLO ESTA LÍNEA: Only the symbol, in pure white on pure black, with no text.
+
+================ COPIAR DESDE AQUÍ ================
+Symbol only, no text and no letters. A minimal, geometric brand mark for a network-cabling company: an isometric hexagon outline made of thin, precise lines, with a small solid node dot on each of the six vertices and one brighter node in the center connected to three of the vertices by thin lines (like a cube seen from a corner, built from network nodes). Single color: pure white on a flat, uniform pure-black background, perfectly centered with a 20% margin, crisp vector-like edges, even stroke weight, no gradients, no glow, no shadow, no 3D effects.
+
+Canvas: square 1:1.
+================ COPIAR HASTA AQUÍ ================
