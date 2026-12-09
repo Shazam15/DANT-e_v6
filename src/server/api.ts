@@ -1,23 +1,23 @@
 // API de DANT-e con Hono. Elysia la monta en /api (ver server.ts), por eso las rutas aquí no llevan el prefijo.
 import { Hono } from "hono";
 import { bodyLimit } from "hono/body-limit";
-import { mkdir } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { estimate } from "../js/pricing.js";
 
+// Solo APIs de Node: en Vercel la función puede ejecutarse con Node aunque en local se use Bun.
 // En Vercel el disco es de solo lectura salvo /tmp, que se borra cuando la función se recicla: ahí las cotizaciones no persisten.
-const directory = process.env.DANTE_DATA_DIR || (process.env.VERCEL ? "/tmp/dante-data" : join(import.meta.dir, "../../data"));
+const directory = process.env.DANTE_DATA_DIR || (process.env.VERCEL ? "/tmp/dante-data" : join(import.meta.dirname, "../../data"));
 const DB = join(directory, "cotizaciones.json");
 await mkdir(directory, { recursive: true });
 
 // ponytail: archivo JSON con escritura serializada en un solo proceso; pasar a SQLite (bun:sqlite) si hay varios procesos
-let queue = Promise.resolve();
+let queue: Promise<unknown> = Promise.resolve();
 const append = (record: object) =>
   (queue = queue.then(async () => {
-    const f = Bun.file(DB);
-    const list = (await f.exists()) ? await f.json() : [];
+    const list: object[] = await readFile(DB, "utf8").then(JSON.parse, () => []);
     list.push(record);
-    await Bun.write(DB, JSON.stringify(list, null, 2));
+    await writeFile(DB, JSON.stringify(list, null, 2));
     return list.length;
   }));
 

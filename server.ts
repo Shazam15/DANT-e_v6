@@ -1,9 +1,8 @@
-// DANT-e: Elysia sirve las páginas compiladas (bun run build) y monta la API de Hono en /api.
-// En Vercel la app se exporta por defecto y los archivos de public/ los sirve la CDN; en local escucha en PORT.
+// DANT-e: Elysia sirve el sitio compilado (bun run build) y monta la API de Hono en /api.
+// En Vercel la app se exporta por defecto; en local escucha en PORT.
 import { Elysia } from "elysia";
-import { join } from "node:path";
 import { api } from "./src/server/api.ts";
-import { pages } from "./src/server/site.gen.ts";
+import { assets, pages } from "./src/server/site.gen.ts";
 
 const SECURITY = {
   "X-Content-Type-Options": "nosniff",
@@ -22,13 +21,17 @@ ${["", "servicios", "proyectos", "nosotros", "cotizar"].map(p => `  <url><loc>${
 </urlset>
 `;
 
-// Archivos de public/ (og.jpg y /static/*). En Vercel no llegan aquí: los atiende la CDN antes que la función.
-const PUBLIC = join(import.meta.dir, "public");
-const servePublic = async (path: string) => {
-  const file = Bun.file(join(PUBLIC, path));
-  if (path.includes("..") || !(await file.exists())) return page(notFound, 404);
-  const cache = path.startsWith("/static/") ? "public, max-age=31536000, immutable" : "public, max-age=3600";
-  return new Response(file, { headers: { ...SECURITY, "Cache-Control": cache } });
+// JS, CSS, imágenes, fuentes y og.jpg salen del módulo generado, no del disco: así funcionan dentro de la función de Vercel.
+// Solo APIs de Node (nada de Bun.*): en Vercel la función puede ejecutarse con Node.
+// Vercel-CDN-Cache-Control hace que la CDN de Vercel guarde la respuesta y no vuelva a llamar a la función.
+const decoded = new Map<string, Buffer>();
+const serveAsset = (path: string) => {
+  const asset = assets[path];
+  if (!asset) return page(notFound, 404);
+  let body = decoded.get(path);
+  if (!body) decoded.set(path, (body = Buffer.from(asset.body, "base64")));
+  const maxAge = path.startsWith("/static/") ? "31536000" : "3600";
+  return new Response(body, { headers: { ...SECURITY, "Content-Type": asset.type, "Cache-Control": `public, max-age=${maxAge}${maxAge === "31536000" ? ", immutable" : ""}`, "Vercel-CDN-Cache-Control": `max-age=${maxAge}` } });
 };
 
 const app = new Elysia()
@@ -39,8 +42,8 @@ Disallow: /api/
 Sitemap: ${SITE}/sitemap.xml
 `, { headers: { ...TXT, "Content-Type": "text/plain" } }))
   .get("/sitemap.xml", () => new Response(sitemap, { headers: { ...TXT, "Content-Type": "application/xml" } }))
-  .get("/og.jpg", () => servePublic("/og.jpg"))
-  .get("/static/*", ({ path }) => servePublic(path))
+  .get("/og.jpg", () => serveAsset("/og.jpg"))
+  .get("/static/*", ({ path }) => serveAsset(path))
   .onError(({ code }) => { if (code === "NOT_FOUND") return page(notFound, 404); });
 
 for (const p of pages) if (p.url !== "/404") app.get(p.url, () => page(p));
