@@ -1,8 +1,9 @@
 // DANT-e: Elysia sirve el sitio compilado (bun run build) y monta la API de Hono en /api.
 // En Vercel la app se exporta por defecto; en local escucha en PORT.
 import { Elysia } from "elysia";
-import { api } from "./src/server/api.ts";
-import { assets, pages } from "./src/server/site.gen.ts";
+// Imports con .js: Vercel compila cada .ts a .js sin reescribir los imports. TypeScript y Bun resuelven .js → .ts en local.
+import { api } from "./src/server/api.js";
+import { assets, pages } from "./src/server/site.gen.js";
 
 const SECURITY = {
   "X-Content-Type-Options": "nosniff",
